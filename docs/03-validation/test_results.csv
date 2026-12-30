@@ -1,0 +1,7 @@
+test_id,expected_condition,actual_result,evidence,status,notes
+T1,"Units verified and converted",,,NOT_RUN,
+T2,"joins one-to-one",,,NOT_RUN,
+T3,"positive denominator",,,NOT_RUN,
+T4,"cohort shares sum to 100% within rounding",,,NOT_RUN,
+T5,"check five workbook cells",,,NOT_RUN,
+T6,"omit unreliable estimates.",,,NOT_RUN,
