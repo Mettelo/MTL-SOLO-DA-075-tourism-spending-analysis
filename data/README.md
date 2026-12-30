@@ -1,5 +1,8 @@
 # Data acquisition and preparation
 
+**Start with [Download and access guide](DOWNLOAD_GUIDE.md).** It contains direct/alternative source links and the data readiness gate.
+
+
 **Official dataset:** [ONS Estimates of overseas residents’ visits and spending](https://www.ons.gov.uk/peoplepopulationandcommunity/leisureandtourism/datasets/estimatesofoverseasresidentsvisitsandspendingintheuk)
 
 Download 2025 annual edition (16 Oct 2026) XLSX; use published visits, spend and nights by country/area of residence where present. Use definitions and quality notes linked from the dataset.

@@ -14,6 +14,13 @@ This is a simulated professional engagement using public data, not a real client
 
 ## 2. Start here: get the data
 
+**Download first:** [Data download and access guide](data/DOWNLOAD_GUIDE.md) — direct file links, alternate publisher routes, exact file choices, large-file handling and first data check.
+
+- [2025 inbound visits and spend workbook (168.6 KB)](https://www.ons.gov.uk/file?uri=%2Fpeoplepopulationandcommunity%2Fleisureandtourism%2Fdatasets%2Festimatesofoverseasresidentsvisitsandspendingintheuk%2F2025%2Festimatesofoverseasresidentsvisitsandspending2025.xlsx)
+- [ONS edition selector](https://www.ons.gov.uk/peoplepopulationandcommunity/leisureandtourism/datasets/estimatesofoverseasresidentsvisitsandspendingintheuk)
+
+
+
 **Official dataset:** [ONS Estimates of overseas residents’ visits and spending](https://www.ons.gov.uk/peoplepopulationandcommunity/leisureandtourism/datasets/estimatesofoverseasresidentsvisitsandspendingintheuk)
 
 Download 2025 annual edition (16 Oct 2026) XLSX; use published visits, spend and nights by country/area of residence where present. Use definitions and quality notes linked from the dataset.
